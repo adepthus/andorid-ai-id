@@ -5,7 +5,7 @@
 
 ## About
 
-I created `andorid-ai-id` back in April 2011, driven by my deep fascination with artificial intelligence and decentralized tech. It’s a conceptual project that came to life after a meaningful conversation I had with Hal Finney, a cryptography pioneer and one of Bitcoin’s earliest adopters, on Twitter (now X) on April 4–5, 2011. The idea was to imagine a platform that could stream data live to AI software on Android devices, rooted in the same trust and independence that defined Bitcoin’s early days.
+I created `andorid-ai-id` back in February 2011, driven by my deep fascination with artificial intelligence and decentralized tech. It’s a conceptual project that came to life after a meaningful conversation I had with Hal Finney, a cryptography pioneer and one of Bitcoin’s earliest adopters, on Twitter (now X) on February 4–5, 2011. The idea was to imagine a platform that could stream data live to AI software on Android devices, rooted in the same trust and independence that defined Bitcoin’s early days.
 
 This repository also marks a personal milestone: my registration of the SkypeID **BITCOIN** at the turn of **2004/2005**—years before Bitcoin even existed. It was a nod to the peer-to-peer spirit I admired in platforms like Skype, which later became a cornerstone of Bitcoin’s philosophy. Hal Finney knew about this registration, which gave our conversation a special historical weight. My interest in AI started even earlier, through my connection with Richard S. Wallace, the creator of AIML, in the botmasters community, where I went by the pseudonym adepthus. This project isn’t functional code—it’s more of a reflection of my curiosity about AI, cryptography, and how they can build trust in digital spaces.
 
